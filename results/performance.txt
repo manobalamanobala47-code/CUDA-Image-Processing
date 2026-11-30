@@ -1,0 +1,24 @@
+
+CUDA-BASED BATCH IMAGE PROCESSING
+=================================
+
+Dataset: CIFAR-10
+Images processed: 1000
+Image dimensions: 32 x 32
+Total pixels: 1024000
+
+GPU: NVIDIA Tesla T4
+CUDA Version: 13.0
+
+CPU Execution Time: 2.50591 ms
+GPU Execution Time: 1.30206 ms
+
+GPU Speedup: 1.93x
+
+CUDA Blocks: 4000
+Threads per Block: 256
+
+Mismatched Pixels: 0
+
+Verification: CPU and GPU outputs match.
+Status: SUCCESS
